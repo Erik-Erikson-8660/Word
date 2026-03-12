@@ -1,0 +1,15 @@
+body{
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #dee6f0;
+    font-family: sans-serif;
+}
+h1{
+    font-family: serif;
+}
+.nav{
+    a{
+        color: black;
+    }
+    margin: 10px auto;
+}
